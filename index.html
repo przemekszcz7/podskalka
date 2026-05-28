@@ -46,6 +46,12 @@
       padding: 0;
     }
 
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
     html {
       scroll-behavior: smooth;
       font-size: 16px;
@@ -56,7 +62,6 @@
       background-color: var(--color-cream-light);
       color: var(--color-charcoal);
       line-height: 1.6;
-      overflow-x: hidden;
     }
 
     h1, h2, h3, h4, .nav-logo {
@@ -112,6 +117,12 @@
       position: relative;
       background: var(--color-cream-light);
       border-radius: 4px;
+    }
+
+    @media (max-width: 580px) {
+      .vintage-border {
+        padding: 15px;
+      }
     }
 
     .vintage-border::before {
@@ -317,7 +328,7 @@
       .nav-links {
         position: fixed;
         top: 0;
-        right: -100%;
+        right: 0;
         width: 80%;
         max-width: 320px;
         height: 100vh;
@@ -326,13 +337,14 @@
         justify-content: center;
         align-items: center;
         gap: 35px;
-        transition: right 0.5s ease;
+        transform: translateX(100%);
+        transition: transform 0.5s ease;
         box-shadow: -10px 0 30px rgba(0,0,0,0.3);
         z-index: 999;
       }
 
       .nav-links.active {
-        right: 0;
+        transform: translateX(0);
       }
 
       .hamburger {
