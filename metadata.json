@@ -1,0 +1,6 @@
+{
+  "name": "Pod Skałką",
+  "description": "Oficjalna strona Restauracji i Domu Weselnego 'Pod Skałką' w Rogoźniku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
